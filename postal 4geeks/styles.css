@@ -1,0 +1,13 @@
+*{ box-sizing: border-box;}
+body{ background-color:  black; font-family:"Handlee";}
+.postcard{width: 500px; margin: 100px auto; background: white;}
+.header{display:flex; padding: 10px;}
+.header h1{width:100%;}
+.header img{height: 80px;}
+.body{display: flex;}
+.body .right-side{width: 50%; padding: 0 25px;}
+.body .left-side{width: 50%; padding: 0 10px;}
+input{border: none; border-bottom: 1px solid gray; outline: none; padding: 5px 0; width: 100%; font-family: "Handlee";}
+input:focus{border-bottom: 1px solid gray;}
+.footer{text-align: center; padding: 20px;}
+button{padding: 4px 25px; font-size: 14px; font-family: "Handlee";font-weight:bold}
